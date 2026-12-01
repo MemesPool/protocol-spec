@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-labelledby="t d">
+  <title id="t">Memes Pool in layers</title>
+  <desc id="d">Elysium at the base, the Uniswap v4 stack above it, the Memes Pool hook and verifier beside the PoolManager, and liquidity providers and traders on top.</desc>
+  <rect width="900" height="470" fill="#0c0d0f"/>
+  <g font-family="DM Mono, ui-monospace, monospace" fill="#f0ede6" font-size="14">
+    <rect x="40" y="380" width="820" height="62" rx="10" fill="#111214" stroke="#f0ede6" stroke-opacity="0.35"/>
+    <text x="60" y="406" font-size="16" font-weight="bold">Elysium, chain id 99901</text>
+    <text x="60" y="428" fill-opacity="0.75">Settles to HyperEVM. HYPE is the gas token.</text>
+
+    <rect x="40" y="215" width="560" height="140" rx="10" fill="#111214" stroke="#f0ede6" stroke-opacity="0.35"/>
+    <text x="60" y="242" font-size="16" font-weight="bold">Uniswap v4, unmodified</text>
+    <rect x="60" y="256" width="150" height="84" rx="8" fill="#0c0d0f" stroke="#f0ede6" stroke-opacity="0.5"/>
+    <text x="75" y="284">PoolManager</text>
+    <text x="75" y="306" fill-opacity="0.7" font-size="12">all pools, all funds</text>
+    <rect x="225" y="256" width="170" height="84" rx="8" fill="#0c0d0f" stroke="#f0ede6" stroke-opacity="0.5"/>
+    <text x="240" y="284">PositionManager</text>
+    <text x="240" y="306" fill-opacity="0.7" font-size="12">position NFTs</text>
+    <rect x="410" y="256" width="170" height="84" rx="8" fill="#0c0d0f" stroke="#f0ede6" stroke-opacity="0.5"/>
+    <text x="425" y="284">Universal Router</text>
+    <text x="425" y="306" fill-opacity="0.7" font-size="12">swaps</text>
+
+    <rect x="630" y="215" width="230" height="140" rx="10" fill="#111214" stroke="#e2705a"/>
+    <text x="650" y="242" font-size="16" font-weight="bold" fill="#e2705a">Memes Pool</text>
+    <rect x="650" y="256" width="190" height="40" rx="8" fill="#0c0d0f" stroke="#e2705a" stroke-opacity="0.7"/>
+    <text x="662" y="281">FeeTierHook</text>
+    <rect x="650" y="304" width="190" height="40" rx="8" fill="#0c0d0f" stroke="#e2705a" stroke-opacity="0.7"/>
+    <text x="662" y="329">LaunchStageVerifier</text>
+
+    <rect x="40" y="60" width="270" height="120" rx="10" fill="#111214" stroke="#f0ede6" stroke-opacity="0.35"/>
+    <text x="60" y="90" font-size="16" font-weight="bold">Liquidity providers</text>
+    <text x="60" y="116" fill-opacity="0.8">pick a fee, 0.3% to 3%</text>
+    <text x="60" y="138" fill-opacity="0.8">pair with HYPE, KNTQ, MONTRA</text>
+    <text x="60" y="160" fill-opacity="0.8">hold a v4 position NFT</text>
+
+    <rect x="330" y="60" width="270" height="120" rx="10" fill="#111214" stroke="#f0ede6" stroke-opacity="0.35"/>
+    <text x="350" y="90" font-size="16" font-weight="bold">Traders</text>
+    <text x="350" y="116" fill-opacity="0.8">swap in plain v4 pools</text>
+    <text x="350" y="138" fill-opacity="0.8">no hook on the swap path</text>
+    <text x="350" y="160" fill-opacity="0.8">no protocol fee</text>
+
+    <rect x="630" y="60" width="230" height="120" rx="10" fill="#111214" stroke="#f0ede6" stroke-opacity="0.35"/>
+    <text x="650" y="90" font-size="16" font-weight="bold">Launchpad</text>
+    <text x="650" y="116" fill-opacity="0.8">read only</text>
+    <text x="650" y="138" fill-opacity="0.8">graduation is stage 2 to 4</text>
+  </g>
+  <g stroke="#e2705a" stroke-width="2" fill="none">
+    <path d="M630 280 H580" stroke-dasharray="6 5"/>
+    <path d="M745 215 V180" stroke-dasharray="6 5"/>
+  </g>
+  <g stroke="#f0ede6" stroke-opacity="0.5" stroke-width="2" fill="none">
+    <path d="M175 180 V215"/>
+    <path d="M465 180 V215"/>
+    <path d="M320 355 V380"/>
+  </g>
+</svg>
