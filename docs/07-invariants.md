@@ -1,6 +1,6 @@
 # 07 Invariants
 
-> Version 1.0.0. Unaudited. These are properties the design intends to hold. Each names how it is tested or enforced.
+> Version 1.0.0. Internal review only. These are properties the design intends to hold. Each names how it is tested or enforced.
 
 ## In short
 

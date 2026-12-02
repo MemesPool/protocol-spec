@@ -27,7 +27,7 @@
 
 Specification for Memes Pool: a way for anyone to open a trading-fee pool for a graduated launchpad meme token on Elysium, with a fee from 0.3% to 3% in 0.1% steps, paired with HYPE, KNTQ or MONTRA. Pools are standard Uniswap v4 pools with a static fee. A hook that implements `beforeInitialize` only validates each pool once and records it in a registry.
 
-> **Version 1.0.0.** This specification describes the contracts deployed on Elysium mainnet (chain id 99901). **The contracts are unaudited.** Where the spec and the deployed bytecode differ, the bytecode is what runs. Please report any difference.
+> **Version 1.0.0.** This specification describes the contracts deployed on Elysium mainnet (chain id 99901). **The contracts have an [internal security review](https://github.com/MemesPool/audits) and no third-party audit yet.** Where the spec and the deployed bytecode differ, the bytecode is what runs. Please report any difference.
 
 ![Layered diagram of Memes Pool: Elysium at the base, the Uniswap v4 stack above it, the Memes Pool hook and verifier beside the PoolManager, and liquidity providers and traders on top](diagrams/hub.svg)
 
@@ -97,6 +97,20 @@ Elysium mainnet, chain id 99901, deployed on 2026-12-01. Both contracts are veri
 
 Pools use the official Uniswap v4 PoolManager (`0xE2e105d3F7209A9DA11f83cCf3E7398a753823F1`) and PositionManager (`0x1d1C51b9d07fD27d36412A2b66CC23D19Eb3E518`). `PoolRepricer` is not deployed. The full list, the configuration at deployment and commands to check it yourself are in [09 Deployment](docs/09-deployment.md). The deployment record is [`deployments/elysium.json`](https://github.com/MemesPool/contracts/blob/main/deployments/elysium.json) in the contracts repository.
 
+## Security
+
+The contracts have an internal security review, published in [MemesPool/audits](https://github.com/MemesPool/audits). It is a review by the Memes Pool team, not a third-party audit, and there is no third-party audit yet. The [full report](https://github.com/MemesPool/audits/blob/main/reports/2026-12-internal-review.md) covers the review period 2026-12-01 to 2026-12-02.
+
+| Severity | Count |
+| --- | --- |
+| Critical | 0 |
+| High | 0 |
+| Medium | 1 |
+| Low | 1 |
+| Informational | 6 |
+
+The Medium finding, MP-01, is that pool creation is permissionless, so the first caller chooses a pool's starting price (pool squatting). It is mitigated in the app: the app reads the pool state before opening or adding liquidity and blocks a pool whose price is off, and every mint carries tight amount maximums. The review notes the residual risk for integrators who skip these checks. See [08 Security considerations](docs/08-security-considerations.md).
+
 ## Diagrams
 
 - [diagrams/hub.svg](diagrams/hub.svg): Memes Pool in layers
@@ -114,6 +128,7 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Se
 - Contracts: https://github.com/MemesPool/contracts
 - SDK: https://github.com/MemesPool/sdk
 - MIPs: https://github.com/MemesPool/mips
+- Audits: https://github.com/MemesPool/audits
 - Brand: https://github.com/MemesPool/brand
 
 ## License

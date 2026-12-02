@@ -1,6 +1,6 @@
 # 03 Eligibility
 
-> Version 1.0.0. Unaudited.
+> Version 1.0.0. Internal review only.
 
 ## In short
 

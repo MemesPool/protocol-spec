@@ -1,6 +1,6 @@
 # 05 Liquidity and positions
 
-> Version 1.0.0. Unaudited.
+> Version 1.0.0. Internal review only.
 
 ## In short
 

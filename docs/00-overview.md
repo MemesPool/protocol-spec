@@ -1,6 +1,6 @@
 # 00 Overview
 
-> Version 1.0.0. Describes the deployed Memes Pool contracts on Elysium (chain id 99901). The contracts are unaudited.
+> Version 1.0.0. Describes the deployed Memes Pool contracts on Elysium (chain id 99901). The contracts have an internal review and no third-party audit yet.
 
 ## In short
 
@@ -33,7 +33,7 @@ A meme token that has graduated from its launchpad trades in one pool at one fee
 - Not a new AMM. Pricing, swaps and liquidity are Uniswap v4.
 - Not a custodian. The hook holds no pool funds and LP positions are NFTs owned by the LPs.
 - Not a launchpad. It only reads one.
-- Not audited. See [08](08-security-considerations.md).
+- Internal review only, no third-party audit yet. See [08](08-security-considerations.md).
 
 ## Reading order
 

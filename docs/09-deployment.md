@@ -1,6 +1,6 @@
 # 09 Deployment
 
-> Version 1.0.0. Elysium mainnet, chain id 99901. Unaudited.
+> Version 1.0.0. Elysium mainnet, chain id 99901. Internal review only.
 
 ## In short
 

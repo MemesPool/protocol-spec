@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for reading the spec closely. The contracts are unaudited, so careful criticism is the most useful contribution.
+Thanks for reading the spec closely. The contracts have only an internal review, so careful criticism is the most useful contribution.
 
 ## Ways to contribute
 
@@ -22,7 +22,7 @@ Thanks for reading the spec closely. The contracts are unaudited, so careful cri
 
 - **Plain first, technical second.** Every document opens with an "In short" block of two or three plain sentences.
 - **Fixed structure.** In short, body sections, Technical details, Open questions.
-- **Honest status.** The contracts are unaudited. Never describe anything as audited, proven or final unless it is.
+- **Honest status.** The contracts have only an internal review and no third-party audit. Never describe anything as audited by a third party, proven or final unless it is.
 - **No invented numbers.** No volume, user, price or date figures unless they come from a cited, reproducible source. Values read from the contracts are stated as such.
 - **Unspecified means unspecified.** If something is undecided, say so and add it to Open questions.
 - **Name things consistently.** Use the terms in the [glossary](docs/glossary.md). The project name is written "Memes Pool".

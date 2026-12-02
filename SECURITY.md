@@ -2,7 +2,7 @@
 
 ## Status
 
-This repository is a specification. The contracts it describes are deployed on Elysium and are unaudited. Review of the specification is valuable, because a flaw in the design is a flaw in the contracts.
+This repository is a specification. The contracts it describes are deployed on Elysium. They have an internal security review ([MemesPool/audits](https://github.com/MemesPool/audits)) and no third-party audit yet. Review of the specification is valuable, because a flaw in the design is a flaw in the contracts.
 
 ## What to report
 

@@ -1,6 +1,6 @@
 # 06 Admin and trust
 
-> Version 1.0.0. Unaudited.
+> Version 1.0.0. Internal review only.
 
 ## In short
 

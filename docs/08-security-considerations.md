@@ -1,14 +1,16 @@
 # 08 Security considerations
 
-> Version 1.0.0. **Unaudited.** Do not rely on these contracts for funds you cannot afford to lose.
+> Version 1.0.0. Internal review only, no third-party audit yet. Do not rely on these contracts for funds you cannot afford to lose.
 
 ## In short
 
-The contracts are small and have one hook callback, but they have not been audited. The main risks for users are not in the hook: they are price at open, squatted pools, thin liquidity and token behaviour. This page lists them with the mitigation for each.
+The contracts are small and have one hook callback, but they have had an internal review only, not a third-party audit. The main risks for users are not in the hook: they are price at open, squatted pools, thin liquidity and token behaviour. This page lists them with the mitigation for each.
 
 ## Audit status
 
-No independent audit has been published. The contracts are covered by unit, fuzz, invariant and fork tests, which are not a substitute for an audit. If an audit is published, it will be linked from the [contracts repository](https://github.com/MemesPool/contracts).
+The contracts have an internal security review, published in [MemesPool/audits](https://github.com/MemesPool/audits). It was done by the Memes Pool team, so it is not an independent audit, and no third-party audit has been published yet. The contracts are also covered by unit, fuzz, invariant and fork tests, which are not a substitute for an audit. If a third-party audit is published, it will be linked from the [contracts repository](https://github.com/MemesPool/contracts).
+
+Result of the internal review: 0 Critical, 0 High, 1 Medium, 1 Low and 6 Informational findings. The Medium finding, MP-01 (pool squatting), is mitigated in the app, as described under risk 2 below. The [report](https://github.com/MemesPool/audits/blob/main/reports/2026-12-internal-review.md) has the details.
 
 ## Risks and mitigations
 

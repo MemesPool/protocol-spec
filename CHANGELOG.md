@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Security section in the README and an updated audit status in 08 Security considerations, linking the internal review in MemesPool/audits.
 - Deployments section in the README, and Sourcify verification links, deployment date and smoke test record in 09 Deployment.
 
 ## [1.0.0] - 2026-12-01

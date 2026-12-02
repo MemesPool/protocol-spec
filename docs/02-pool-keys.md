@@ -1,6 +1,6 @@
 # 02 Pool keys
 
-> Version 1.0.0. Unaudited. Normative keywords MUST, SHOULD and MAY are used as in RFC 2119.
+> Version 1.0.0. Internal review only. Normative keywords MUST, SHOULD and MAY are used as in RFC 2119.
 
 ## In short
 
