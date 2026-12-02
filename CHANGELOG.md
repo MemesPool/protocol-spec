@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [Unreleased]
+
+### Added
+
+- Deployments section in the README, and Sourcify verification links, deployment date and smoke test record in 09 Deployment.
+
 ## [1.0.0] - 2026-12-01
 
 ### Added

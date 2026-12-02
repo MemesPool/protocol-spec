@@ -86,6 +86,17 @@ Changes to the design are proposed in the [MIPs repository](https://github.com/M
 
 See the [changelog](CHANGELOG.md) for release history.
 
+## Deployments
+
+Elysium mainnet, chain id 99901, deployed on 2026-12-01. Both contracts are verified on Sourcify.
+
+| Contract | Address | Source |
+| --- | --- | --- |
+| `FeeTierHook` | `0x24DB6c3058E518Df626d07A79d7707Cbd804e000` | [Sourcify](https://repo.sourcify.dev/99901/0x24DB6c3058E518Df626d07A79d7707Cbd804e000) |
+| `LaunchStageVerifier` | `0xaB249c3bf80027139f5318350E9bC6d33f12D7f3` | [Sourcify](https://repo.sourcify.dev/99901/0xaB249c3bf80027139f5318350E9bC6d33f12D7f3) |
+
+Pools use the official Uniswap v4 PoolManager (`0xE2e105d3F7209A9DA11f83cCf3E7398a753823F1`) and PositionManager (`0x1d1C51b9d07fD27d36412A2b66CC23D19Eb3E518`). `PoolRepricer` is not deployed. The full list, the configuration at deployment and commands to check it yourself are in [09 Deployment](docs/09-deployment.md). The deployment record is [`deployments/elysium.json`](https://github.com/MemesPool/contracts/blob/main/deployments/elysium.json) in the contracts repository.
+
 ## Diagrams
 
 - [diagrams/hub.svg](diagrams/hub.svg): Memes Pool in layers

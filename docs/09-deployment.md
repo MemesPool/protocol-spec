@@ -23,6 +23,15 @@ The two Memes Pool contracts are deployed on Elysium mainnet. Everything else th
 | `FeeTierHook` | [`0x24DB6c3058E518Df626d07A79d7707Cbd804e000`](https://elysium.kinetiq.xyz/address/0x24DB6c3058E518Df626d07A79d7707Cbd804e000) |
 | `LaunchStageVerifier` | [`0xaB249c3bf80027139f5318350E9bC6d33f12D7f3`](https://elysium.kinetiq.xyz/address/0xaB249c3bf80027139f5318350E9bC6d33f12D7f3) |
 
+Both contracts are verified on Sourcify, and a local build of the published source matches the on-chain runtime bytecode (immutables masked):
+
+| Contract | Sourcify | Match |
+| --- | --- | --- |
+| `FeeTierHook` | [repo.sourcify.dev/99901/0x24DB6c3058E518Df626d07A79d7707Cbd804e000](https://repo.sourcify.dev/99901/0x24DB6c3058E518Df626d07A79d7707Cbd804e000) | runtime match, solc 0.8.26 |
+| `LaunchStageVerifier` | [repo.sourcify.dev/99901/0xaB249c3bf80027139f5318350E9bC6d33f12D7f3](https://repo.sourcify.dev/99901/0xaB249c3bf80027139f5318350E9bC6d33f12D7f3) | runtime match, solc 0.8.26 |
+
+Deployment date: 2026-12-01. The Elysium Explorer sits behind a bot challenge, so verification there is still pending a manual submission. The addresses are also recorded in [`deployments/elysium.json`](https://github.com/MemesPool/contracts/blob/main/deployments/elysium.json). A live smoke test (open a pool, mint, swap, collect, remove, burn) ran on 2026-12-02 and is recorded in [`deployments/elysium-smoketest-2026-12-02.json`](https://github.com/MemesPool/contracts/blob/main/deployments/elysium-smoketest-2026-12-02.json).
+
 `FeeTierHook` is deployed through the CREATE2 factory at `0x4e59b44847b379578588920cA78FbF26c0B4956C` with a mined salt, so its address ends in exactly the `beforeInitialize` flag, `0x2000`. `LaunchStageVerifier` is deployed with CREATE.
 
 ## Configuration at deployment
@@ -76,4 +85,4 @@ cast call $HOOK "tickSpacingForFee(uint24)(int24)" 10000
 
 ## Open questions
 
-- Publishing the explorer verification status of both contracts in this table.
+- Verification of both contracts on the official Elysium Explorer, once it accepts programmatic submissions.
